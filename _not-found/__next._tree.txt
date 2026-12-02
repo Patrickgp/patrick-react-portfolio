@@ -1,4 +1,4 @@
 :HL["/patrick-react-portfolio/_next/static/chunks/0n58tw5y0qgr_.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"s6sDE9o2Y0hsIhi4BIitk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mjWaY868Ddau5Hsc8JvDy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
