@@ -1,46 +1,31 @@
-  # Patrick's React Portfolio
+# Patrick Poopathi — Portfolio
 
-  ##
-  Live URL: https://patrickgp.github.io/patrick-react-portfolio/
+A responsive personal portfolio built with Next.js, React, TypeScript, and CSS. It introduces Patrick, highlights selected projects, and links to his public profiles and email.
 
-  # Description
-  The goal of this project was to provide an example of my ability to build a single page application. Utilizing react router and react I created a portfolio site that showcases my past projects as well as information about myself and my goals.
-  ### Tech used in program: HTML, CSS, JavaScript, Node.js, React-Bootstrap, React, React-Router-DOM
+## Development
 
-  # Table of Contents
-  * [Installation](#installation)
-  * [Usage](#usage)
-  * [Contributing](#contributing)
-  * [License](#license)
-  * [Feedback & QA](#questions)
-  * [Test](#test)
-  
-  # Installation
-  The following necessary dependencies must be installed to successfully run the application: refer to package.json file.
-  # Usage
-  In order to use this app, N/A
+```bash
+npm run dev
+```
 
-  # Contributing
-  Users can contribute by providing feedback through opening issues.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-  # License
-  This project is licensed under the None license.
-  ##  
-  ### 
-  
-  # Feedback & QA
-  If you have any questions or feedback regarding the repo, open an issue.
-  Github link: https://github.com/Patrickgp.
-  Email me: patrickgpoopathi@gmail.com
+## Checks
 
-  # Test
-  N/A
-  
-  # Screenshots
-  
-  * Screenshot of About Me Component
-<img width="1624" alt="Screen Shot 2022-10-11 at 9 21 13 AM" src="https://user-images.githubusercontent.com/86730331/195102468-566cb60e-de61-46cb-b96f-07a0b07e297e.png">
+```bash
+npm run lint
+npm run build
+```
 
-* Screenshot of Home Component
-<img width="1624" alt="Screen Shot 2022-10-11 at 9 21 19 AM" src="https://user-images.githubusercontent.com/86730331/195102568-ca7a8196-c09a-48af-8712-96537899cf68.png">
+## Deploy to GitHub Pages
 
+The static export is configured for the existing project site at
+`https://patrickgp.github.io/patrick-react-portfolio/`.
+
+```bash
+npm run deploy
+```
+
+This builds the site into `out/`, adds `.nojekyll` so GitHub Pages serves
+Next.js assets under `_next/`, and publishes the directory to the `gh-pages`
+branch.
